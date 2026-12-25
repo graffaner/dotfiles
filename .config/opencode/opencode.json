@@ -208,6 +208,126 @@
     },
     {
       "action": "shell",
+      "resource": "git remote -v",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git check-ignore *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git branch -a",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git branch -r",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git branch --list *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git grep *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pnpm ls *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pnpm why *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "tr *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "du *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "ps *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "lsof *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "true",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "false",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "nl *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git merge-base *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git branch -vv",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git show-ref *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "officecli validate *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "officecli get *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "officecli query *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "officecli view *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "officecli --help",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "officecli --version",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
       "resource": "find *-delete*",
       "effect": "ask"
     },
@@ -239,31 +359,6 @@
     {
       "action": "shell",
       "resource": "sed *--in-place*",
-      "effect": "ask"
-    },
-    {
-      "action": "shell",
-      "resource": "*.env*",
-      "effect": "ask"
-    },
-    {
-      "action": "shell",
-      "resource": "*.ssh*",
-      "effect": "ask"
-    },
-    {
-      "action": "shell",
-      "resource": "*.aws*",
-      "effect": "ask"
-    },
-    {
-      "action": "shell",
-      "resource": "*gcloud*",
-      "effect": "ask"
-    },
-    {
-      "action": "shell",
-      "resource": "*credentials*",
       "effect": "ask"
     },
     {
@@ -383,18 +478,173 @@
     },
     {
       "action": "shell",
-      "resource": "npm run test*",
+      "resource": "npm test *",
       "effect": "allow"
     },
     {
       "action": "shell",
-      "resource": "npm run lint*",
+      "resource": "npm run test *",
       "effect": "allow"
     },
     {
       "action": "shell",
-      "resource": "npm run typecheck*",
+      "resource": "npm run lint *",
       "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "npm run typecheck *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pnpm test *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pnpm run test *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pnpm lint *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pnpm run lint *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pnpm run typecheck *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "npx tsc --noEmit *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pnpm exec tsc --noEmit *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "npx eslint *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pnpm exec eslint *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "npx prettier --check *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pnpm exec prettier --check *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "npx tsx --test *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "pnpm exec tsx --test *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "glab mr view *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "glab mr diff *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "npm view *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git fetch *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git ls-remote *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "npm run lint *--fix*",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "pnpm lint *--fix*",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "pnpm run lint *--fix*",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "npx eslint *--fix*",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "pnpm exec eslint *--fix*",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "npx prettier *--write*",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "pnpm exec prettier *--write*",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "*.env*",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "*.ssh*",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "*.aws*",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "*gcloud*",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "*credentials*",
+      "effect": "ask"
     },
     {
       "action": "shell",
@@ -537,10 +787,7 @@
     "google-vertex": {
       "settings": {
         "project": "nea-lrf-navi-dev",
-        "location": "us",
-        "googleAuthOptions": {
-          "keyFile": "~/.config/gcloud/application_default_credentials.json"
-        }
+        "location": "us"
       }
     }
   },
@@ -741,6 +988,126 @@
         },
         {
           "action": "shell",
+          "resource": "git remote -v",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "git check-ignore *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "git branch -a",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "git branch -r",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "git branch --list *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "git grep *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "pnpm ls *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "pnpm why *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "tr *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "du *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "ps *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "lsof *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "true",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "false",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "nl *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "git merge-base *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "git branch -vv",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "git show-ref *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "officecli validate *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "officecli get *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "officecli query *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "officecli view *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "officecli --help",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "officecli --version",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
           "resource": "find *-delete*",
           "effect": "ask"
         },
@@ -772,31 +1139,6 @@
         {
           "action": "shell",
           "resource": "sed *--in-place*",
-          "effect": "ask"
-        },
-        {
-          "action": "shell",
-          "resource": "*.env*",
-          "effect": "ask"
-        },
-        {
-          "action": "shell",
-          "resource": "*.ssh*",
-          "effect": "ask"
-        },
-        {
-          "action": "shell",
-          "resource": "*.aws*",
-          "effect": "ask"
-        },
-        {
-          "action": "shell",
-          "resource": "*gcloud*",
-          "effect": "ask"
-        },
-        {
-          "action": "shell",
-          "resource": "*credentials*",
           "effect": "ask"
         },
         {
@@ -916,18 +1258,173 @@
         },
         {
           "action": "shell",
-          "resource": "npm run test*",
+          "resource": "npm test *",
           "effect": "allow"
         },
         {
           "action": "shell",
-          "resource": "npm run lint*",
+          "resource": "npm run test *",
           "effect": "allow"
         },
         {
           "action": "shell",
-          "resource": "npm run typecheck*",
+          "resource": "npm run lint *",
           "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "npm run typecheck *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "pnpm test *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "pnpm run test *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "pnpm lint *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "pnpm run lint *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "pnpm run typecheck *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "npx tsc --noEmit *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "pnpm exec tsc --noEmit *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "npx eslint *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "pnpm exec eslint *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "npx prettier --check *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "pnpm exec prettier --check *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "npx tsx --test *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "pnpm exec tsx --test *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "glab mr view *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "glab mr diff *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "npm view *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "git fetch *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "git ls-remote *",
+          "effect": "allow"
+        },
+        {
+          "action": "shell",
+          "resource": "npm run lint *--fix*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "pnpm lint *--fix*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "pnpm run lint *--fix*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "npx eslint *--fix*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "pnpm exec eslint *--fix*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "npx prettier *--write*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "pnpm exec prettier *--write*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "*.env*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "*.ssh*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "*.aws*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "*gcloud*",
+          "effect": "ask"
+        },
+        {
+          "action": "shell",
+          "resource": "*credentials*",
+          "effect": "ask"
         },
         {
           "action": "shell",
@@ -1218,5 +1715,21 @@
       "resource": "edit:*.env.example",
       "effect": "allow"
     }
-  ]
+  ],
+  "mcp": {
+    "servers": {
+      "browse": {
+        "type": "local",
+        "command": [
+          "/Users/lchen/Library/pnpm/bin/browse",
+          "mcp"
+        ],
+        "cwd": "/Users/lchen",
+        "pool": true,
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
+      }
+    }
+  }
 }
